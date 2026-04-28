@@ -1,0 +1,5 @@
+{
+  "command": "/review",
+  "description": "Perform a security and clean code check on the current file or selection.",
+  "prompt": "Act as a strict Senior Security Engineer. Review the selected code for OWASP vulnerabilities, hardcoded secrets, insecure endpoints, and skipping validations. Suggest specific refactoring steps to align with the MVC pattern and clean code guidelines specified in CLAUDE.md."
+}

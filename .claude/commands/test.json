@@ -1,0 +1,5 @@
+{
+  "command": "/test",
+  "description": "Generate Jest unit tests covering edge cases.",
+  "prompt": "Analyze the selected code and generate robust Jest unit tests. Include tests for: 1) Happy path, 2) Missing required fields, 3) Invalid data types, 4) Not found (404) scenarios, and 5) Empty states. Ensure no real network calls are made and state is mocked properly."
+}

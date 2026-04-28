@@ -1,0 +1,5 @@
+{
+  "command": "/docs",
+  "description": "Generate standard documentation or JSDoc comments.",
+  "prompt": "Generate clear, concise JSDoc comments for the selected functions or classes. Include @param, @returns, @throws tags, and update any relevant OpenAPI 3.0 YAML definitions if an endpoint was modified."
+}

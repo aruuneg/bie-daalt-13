@@ -1,0 +1,5 @@
+{
+  "command": "/commit",
+  "description": "Generate a conventional commit message based on git diff.",
+  "prompt": "Analyze the provided code changes and generate a commit message following the Conventional Commits specification (e.g., feat:, fix:, docs:, refactor:, test:). Keep the summary under 50 characters and provide an optional body explaining the 'why' behind the change."
+}
